@@ -23,7 +23,7 @@
             "assets": [
               {
                 "glob": "**/*",
-                "input": "public"
+                "input": "src/assets"  
               }
             ],
             "styles": [
@@ -35,6 +35,7 @@
               "entry": "src/server.ts"
             }
           },
+          
           "configurations": {
             "production": {
               "budgets": [
@@ -82,7 +83,7 @@
             "assets": [
               {
                 "glob": "**/*",
-                "input": "public"
+                "input": "src/assets"  
               }
             ],
             "styles": [

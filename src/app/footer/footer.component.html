@@ -1,0 +1,46 @@
+<section style="display: flex; gap: 150px; justify-content: center; align-items: center; background-color: rgb(73, 36, 71); height: 50vh; width: 100%;">
+  <div style="color: white">
+     <h1>CONTACT US</h1>
+     <div style="display: flex; flex-direction: column; gap: 20px">
+         <span>info@mysite.com</span>
+         <span>Tel: 123-456-7890</span>
+     </div>
+     <div class="icons" style="display: flex; gap: 5px; padding-top: 20px">
+        <i style="cursor:pointer"  class="fa-brands fa-apple"></i>
+        <i style="cursor:pointer"  class="fa-brands fa-amazon"></i>
+        <i  style="cursor:pointer" class="fa-brands fa-facebook-f"></i>
+        <i style="cursor:pointer"  class="fa-brands fa-twitter"></i>
+     </div>
+  </div>
+
+  <div class="form-submission">
+       <form #form="ngForm" (ngSubmit)="onSubmit(form)"
+         style="width: 100%; margin-top: 8px;">
+            <input 
+               class="input"
+               type="text"
+               ngModel
+               #name="ngModel"
+               required
+               name="name1"
+               placeholder="Name"
+               style="width: 100%; padding-top:10px;padding-bottom: 10px;  margin-bottom: 10px;">
+               
+               <input 
+               class="input"
+                type="text"
+                required
+                ngModel
+                name="email"
+                email
+                #email="ngModel"
+                 placeholder="Email"
+                  style="width: 100%; padding-top:10px;padding-bottom: 10px;  margin-bottom: 10px;">
+            
+            @if(email.touched&&email.dirty&&email.invalid){
+               <p class="control-error">Invalid email address entered</p>
+            }
+                  <button class="submit-btn" type="submit" style="padding: 10px 20px; width: 100%; background-color: rgb(255, 102, 0); color: white; border: none; cursor: pointer;">Subscribe Now</button>
+       </form>
+   </div>
+</section>

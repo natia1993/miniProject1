@@ -1,0 +1,55 @@
+<section  style="position: relative;">
+
+
+   
+   <div style="position:relative">
+      <div class="hamburger" style="position:absolute; z-index:999; right:80px; " (click)="hamburgerMenu()">
+        <i *ngIf="!show" class="fas fa-bars fa-3x"></i>
+        <i *ngIf="show" class="fa-solid fa-x fa-3x"></i>
+     </div>
+      <img class="img-cover" style="width:100%; height:500px;" src="./1103452-colorful-digital-art-depth-of-field-abstract-3D-artwork-symmetry-cube-triangle-pattern-geometry-circle-optical-illusion-pastel-ART-color-shape-design-floor-line-font (1).jpg" alt=""/>
+   </div>
+   
+
+   <div style="width:300px; height:300px; position:absolute; top:50%; left:50%; transform: translate(-50%, -50%); z-index:999; display:flex; justify-content:center; align-items:center; flex-direction:column; text-align:center;">
+      <img src="./41d000_a58ac793bc043c0a0e6725fe51ae74d2.png" style="width:150px;"/>
+      <h1 style="color:white; margin-top:15px;">
+         Listen to our new EP <br>
+         <span style="font-size:32px; letter-spacing:5px;">SWIM</span>
+      </h1>
+   </div>
+</section>
+
+<section style="padding-top:80px; text-align:center;">
+   <iframe 
+      class="video"
+      width="550" 
+      height="365"
+      src="https://www.youtube.com/embed/U5GilsrWyh4?autoplay=1&mute=1&loop=1&playlist=U5GilsrWyh4"
+      frameborder="0"
+      allow="autoplay; encrypted-media"
+      allowfullscreen
+      style="border-radius:12px;">
+   </iframe>
+
+  <div class="audio" style="width:550px; margin:40px auto; background:white; border-radius:12px; color:black; font-family:Arial; padding:20px;">
+ <!-- <img  style="width:150px;" src="./41d000_a58ac793bc043c0a0e6725fe51ae74d2.png" alt=""> -->
+
+<audio  controls style="width:100%; margin-bottom:15px;">
+  <source src="src\assets\Carmen Twillie, Lebo M. - Circle of Life (From _The Lion King_).mp3" type="audio" />
+</audio>
+
+  <ul style="list-style:none; padding:0; margin:0; text-align:left;">
+    <li 
+      *ngFor="let track of tracks" 
+      (click)="selectTrack(track.src)"
+      style="padding:8px 0; cursor:pointer;"
+      [style.color]="currentSrc === track.src ? '#A741D9' : 'black'"
+      [style.font-weight]="currentSrc === track.src ? 'bold' : 'normal'">
+      {{ track.name }}
+    </li>
+  </ul>
+
+</div>
+
+</section>

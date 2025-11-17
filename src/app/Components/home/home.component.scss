@@ -1,0 +1,28 @@
+.img-cover{
+   filter: contrast(250%);
+   filter: grayscale(20%);
+}
+.fa-bars .fa-solid{
+   font-size: 32px!important;
+}
+.hamburger{
+   display:none;
+}
+@media (max-width:480px){
+.img-cover{
+   width:100%;
+}
+.video{
+   width:100%!important
+}
+.audio{
+   width:100%!important
+}
+.hamburger{
+   display:block!important;
+   top:30px;
+   left:80%;
+}
+
+}
+
